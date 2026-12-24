@@ -1,0 +1,24 @@
+{
+  "name": "neon-animation",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "shot": "node cdp.mjs .shots adimlar.mjs",
+    "shot:robot": "node cdp.mjs .shots robot-adimlar.mjs",
+    "shot:ai": "node cdp.mjs .shots ai-adimlar.mjs",
+    "shot:lib": "node cdp.mjs .shots lib-adimlar.mjs"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
